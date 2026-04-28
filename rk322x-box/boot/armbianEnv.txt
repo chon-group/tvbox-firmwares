@@ -1,0 +1,9 @@
+verbosity=1
+extraargs=coherent_pool=2M
+bootlogo=false
+overlay_prefix=rk322x
+fdtfile=rk322x-box.dtb
+rootdev=UUID=3311c6e9-257f-4534-80fc-1fa6338a7b9d
+rootfstype=ext4
+overlays=cpu-hs emmc led-conf-default
+usbstoragequirks=0x2537:0x1066:u,0x2537:0x1068:u
