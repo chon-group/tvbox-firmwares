@@ -1,0 +1,16 @@
+# Binários: nunca converter fim de linha
+*.ko     binary
+*.dtb    binary
+*.dtbo   binary
+*.bin    binary
+*.scr    binary
+*.bmp    binary
+*.img    binary
+*.jpeg   binary
+*.png    binary
+*.pdf    binary
+
+# Texto que vai para o Linux: manter LF no repositório
+*.md     text eol=lf
+*.txt    text eol=lf
+*.cmd    text eol=lf
