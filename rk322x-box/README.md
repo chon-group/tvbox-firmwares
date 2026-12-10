@@ -140,5 +140,5 @@ caminho diferente do esperado pelo módulo = interface não sobe.
 
 **Documentação do projeto**
 
-- [`tv-box-linux`](https://github.com/chon-group/tv-box-linux) — identificação de
+- [`tv-box-linux`](https://github.com/caioamorimr/tv-box-linux) — identificação de
   hardware, instalação, drivers e a família H6.

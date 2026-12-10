@@ -11,14 +11,19 @@ DTB e overlays — e que o script de build copia para dentro da imagem.
 
 ## Quem consome este repositório
 
-| Script | Pasta lida | Modelos |
-| ------ | ---------- | ------- |
-| [`buildChonOS/TV-BOX/rk322x/chonos2RK322x.sh`](https://github.com/chon-group/buildChonOS) | `.cache/tvboxes/<TVBOXMODEL>` | família Rockchip RK322x |
-| `buildChonOS/TV-BOX/h6/chonos2H6.sh` | idem, quando houver pasta aqui | família Allwinner H6 (ainda não publicado) |
+| Script (repositório `buildChonOS`) | Pasta lida | Modelos |
+| ---------------------------------- | ---------- | ------- |
+| `TV-BOX/rk322x/chonos2RK322x.sh` | `.cache/tvboxes/<TVBOXMODEL>` | família Rockchip RK322x |
+| `TV-BOX/h6/chonos2H6.sh` | idem, quando houver pasta aqui | família Allwinner H6 (ainda não publicado) |
+
+O `buildChonOS` é um repositório **privado** do grupo; por isso não há link para
+ele aqui. Nada neste repositório depende de acesso a ele: o contrato de caminhos
+está descrito abaixo e é tudo que o build precisa.
 
 O script clona este repositório em `.cache/tvboxes` (clone raso, com `git pull` a
 cada build) e exige que exista uma pasta com o nome exato do `TVBOXMODEL`. Se não
 existir, o build aborta com `ERRO: modelo 'X' não encontrado`.
+
 
 ## Estrutura
 
@@ -143,10 +148,10 @@ conversão de fim de linha, não edição: restaure com
 
 ## Documentação relacionada
 
-- [`tv-box-linux`](https://github.com/chon-group/tv-box-linux) — identificação de
+- [`tv-box-linux`](https://github.com/caioamorimr/tv-box-linux) — identificação de
   hardware, instalação, drivers de Wi-Fi e a família H6.
-- [`buildChonOS`](https://github.com/chon-group/buildChonOS) — scripts que geram
-  as imagens para PC, Raspberry Pi e TV box.
+- `buildChonOS` — scripts que geram as imagens para PC, Raspberry Pi e TV box;
+  repositório privado do grupo, sem link público.
 - [chonOS](https://os.chon.group) — sistema operacional para sistemas
   multiagentes BDI embarcados.
 
